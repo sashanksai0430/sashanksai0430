@@ -1,33 +1,24 @@
-<svg width="1000" height="320" viewBox="0 0 1000 320" xmlns="http://www.w3.org/2000/svg">
+<svg width="1000" height="270" viewBox="0 0 1000 270" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117" />
-      <stop offset="100%" stop-color="#161b22" />
-    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#21262d" stroke-width="1" />
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
   </defs>
 
-  
-  <rect x="0" y="0" width="1000" height="320" rx="14" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5" />
+  <rect x="0" y="0" width="1000" height="270" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <rect x="0" y="0" width="1000" height="270" rx="14" fill="url(#grid)" />
+  <rect x="0" y="0" width="1000" height="270" rx="14" fill="url(#glow)" />
+
+  <text x="500" y="76" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="3">B.TECH CSE '26 · KL UNIVERSITY</text>
+  <text x="500" y="132" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="44" font-weight="700">Sai Sashank Sakalabakthula</text>
+  <text x="500" y="172" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="18">AI/ML &amp; Full-Stack Engineer — Building RAG Pipelines &amp; Backend APIs</text>
 
   
-  <rect x="34" y="54" width="4" height="175" rx="2" fill="#58a6ff" />
-
-  
-  <text x="54" y="68" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.8">COMPUTER SCIENCE / GRADUATE 2026</text>
-
-  
-  <text x="54" y="122" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="40" font-weight="700">Sai Sashank Sakalabakthula</text>
-
-  
-  <text x="54" y="158" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="16">Building production-ready RAG systems, LLM tooling, and scalable backend APIs.</text>
-  <text x="54" y="186" fill="#79c0ff" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">AI/ML &amp; Full-Stack Engineer | B.Tech CSE '26 | Open to Opportunities</text>
-
-  
-  <rect x="54" y="205" width="470" height="30" rx="15" fill="#1f6feb" fill-opacity="0.14" stroke="#388bfd" stroke-opacity="0.45" stroke-width="1" />
-  <circle cx="72" cy="220" r="4" fill="#3fb950" />
-  <text x="84" y="225" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13">Open to full-time AI/ML, Backend, Full-Stack &amp; Remote AI roles.</text>
-
-  
-  <text x="54" y="286" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13">Andhra Pradesh, India</text>
-  <text x="946" y="286" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.2">AI/ML / RAG / FULL-STACK</text>
+  <rect x="330" y="198" width="340" height="32" rx="16" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <circle cx="354" cy="214" r="4" fill="#3fb950" />
+  <text x="510" y="219" text-anchor="middle" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">AVAILABLE FOR OPPORTUNITIES</text>
 </svg>
