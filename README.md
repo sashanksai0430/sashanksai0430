@@ -39,4 +39,18 @@
 
 | Project | Highlights | Tech |
 | :--- | :--- | :--- |
-| **[DocuMind RAG Engine](https://github.com/sashanksai0430)** | End-to-end RAG engine with document ingestion, vector indexing, and
+| **[DocuMind RAG Engine](https://github.com/sashanksai0430)** | End-to-end RAG engine with document ingestion, vector indexing, and clickable source citations. | `Python` `FastAPI` `ChromaDB` `Claude API` |
+| **[GuardDoc](https://github.com/sashanksai0430)** | Privacy-first offline RAG system running locally with zero external API calls. | `Ollama` `ChromaDB` `FastAPI` |
+| **[Agentic RAG Guardrails](https://github.com/sashanksai0430)** | Reliability layer preventing hallucinations, prompt injections, and off-topic queries. | `Python` `Agentic RAG` |
+| **[AI App Compiler & Generator](https://github.com/sashanksai0430)** | Prompt-to-app tooling that orchestrates LLM prompts and validates generated code. | `Python` `LLMs` |
+| **[GraphRAG Knowledge Base](https://github.com/sashanksai0430)** | Knowledge-graph retrieval built for multi-hop reasoning beyond vector search. | `Neo4j` `GraphRAG` `Python` |
+| **[TaskCLI](https://github.com/sashanksai0430/taskcli)** | Clean, modular command-line task manager built for fast terminal workflows. | `Python` `CLI` |
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sashanksai0430&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sashanksai0430&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+</p>
