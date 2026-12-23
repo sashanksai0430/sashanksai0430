@@ -1,0 +1,44 @@
+<svg width="1000" height="320" viewBox="0 0 1000 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <clipPath id="circleClip">
+      <circle cx="800" cy="148" r="88" />
+    </clipPath>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58a6ff" />
+      <stop offset="100%" stop-color="#3fb950" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="0" y="0" width="1000" height="320" rx="14" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5" />
+
+  
+  <rect x="34" y="54" width="4" height="175" rx="2" fill="#58a6ff" />
+
+  
+  <text x="54" y="68" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.8">COMPUTER SCIENCE / GRADUATE 2026</text>
+
+  
+  <text x="54" y="122" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="40" font-weight="700">Sai Sashank Sakalabakthula</text>
+
+  
+  <text x="54" y="158" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="16">Building production-ready RAG systems, LLM tooling, and scalable backend APIs.</text>
+  <text x="54" y="186" fill="#79c0ff" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">AI/ML &amp; Full-Stack Engineer | B.Tech CSE '26 | Open to Opportunities</text>
+
+  
+  <rect x="54" y="205" width="470" height="30" rx="15" fill="#1f6feb" fill-opacity="0.14" stroke="#388bfd" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="72" cy="220" r="4" fill="#3fb950" />
+  <text x="84" y="225" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13">Open to full-time AI/ML, Backend, Full-Stack &amp; Remote AI roles.</text>
+
+  
+  <circle cx="800" cy="148" r="94" fill="none" stroke="url(#ringGrad)" stroke-width="3" />
+  
+
+  
+  <text x="54" y="286" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13">Andhra Pradesh, India</text>
+  <text x="800" y="286" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.2">AI/ML / RAG / FULL-STACK</text>
+</svg>
