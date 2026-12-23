@@ -6,7 +6,7 @@
   <a href="https://github.com/sashanksai0430">GitHub</a> ·
   <a href="https://sashanksai0430.github.io/Portfolio/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/sai-sashank-s-56a21228b">LinkedIn</a> ·
-  <a href="mailto:sashanksai0430@gmail.com">Email</a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sashanksai0430@gmail.com">Email</a>
 </p>
 
 ---
